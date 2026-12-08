@@ -38,6 +38,11 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
+  --color-text-subtle: var(--text-subtle);
+  --color-text-bold: var(--text-bold);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-subtle: var(--brand-subtle);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -91,6 +96,12 @@
   --sidebar-accent-foreground: #343434;
   --sidebar-border: #e5e5e5;
   --sidebar-ring: #a3a3a3;
+  /* Wise tokens from Figma */
+  --text-subtle: #5a5e58;
+  --text-bold: #0b0c0a;
+  --brand: #9ee770;
+  --brand-foreground: #163300;
+  --brand-subtle: #d6f9ce;
 }
 
 /* DESIGNER: Dark mode — add class "dark" to <html> to enable; these vars override :root in dark mode */
