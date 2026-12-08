@@ -12,7 +12,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
-import { ArrowUpCircle, PlusCircle, ChevronDown } from "lucide-react"
+import { ArrowUpCircle, PlusCircle } from "lucide-react"
 
 /**
  * DESIGNER NOTE: Wise-style dashboard — layout and structure only.
@@ -40,23 +40,24 @@ const RECENT_TRANSACTIONS = [
 
 export default function Home() {
   return (
-    <div className="flex flex-1 flex-col gap-8 p-6">
+    <div className="mx-auto flex w-full max-w-[976px] flex-1 flex-col gap-8 p-6">
       {/* Total balance + actions */}
-      <section className="space-y-4">
-        <h2 className="text-sm font-medium text-muted-foreground">Total balance</h2>
-        <p className="text-3xl font-bold tracking-tight">1.00 EUR</p>
-        <div className="flex flex-wrap gap-2">
-          <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90">
+      <section className="flex flex-col font-[family-name:var(--font-inter)]">
+        <h2 className="text-base font-normal leading-6 text-text-subtle">Total balance</h2>
+        <p className="text-[32px] font-semibold leading-10 tracking-[-2px] text-text-bold">
+          1.00 EUR
+        </p>
+        <div className="mt-5 flex flex-wrap gap-2.5">
+          <Button className="h-auto rounded-full bg-brand px-3 py-1.5 text-sm font-semibold leading-5 text-brand-foreground hover:bg-brand/90">
             Send
           </Button>
-          <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90">
+          <Button className="h-auto rounded-full bg-brand-subtle px-3 py-1.5 text-sm font-semibold leading-5 text-brand-foreground hover:bg-brand-subtle/80">
             Add money
           </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button size="sm" variant="outline" className="gap-1">
+              <Button className="h-auto rounded-full bg-brand-subtle px-3 py-1.5 text-sm font-semibold leading-5 text-brand-foreground hover:bg-brand-subtle/80">
                 Request
-                <ChevronDown className="size-4" />
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="start">
